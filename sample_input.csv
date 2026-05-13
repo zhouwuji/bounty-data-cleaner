@@ -1,0 +1,7 @@
+title,project,skills,payout,deadline_days,effort
+Build bounty cards,QuestBoard,"frontend, react, typescript",$250,2,2
+Build bounty cards,QuestBoard,"frontend, react, typescript",$250,2,2
+Clean CSV export,OpsDAO,"script, python, automation",$180,1,1
+Creator payout panel,Atlas,"data, dashboard, sql",$400,4,3
+Rust parser tool,ValidatorLab,"rust, cli",$600,5,4
+Submission QA helper,LaunchKit,"frontend, qa",$120,1,1
